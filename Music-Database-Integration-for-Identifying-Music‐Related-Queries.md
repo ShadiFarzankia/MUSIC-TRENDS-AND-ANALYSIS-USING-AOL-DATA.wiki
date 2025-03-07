@@ -22,3 +22,6 @@ This additional dataset allowed us to precisely filter and analyze music-related
 
 ## Code Implementation
 The Jupyter Notebook containing the complete code for web scraping and processing the music data is available in `Music_Data_Webscraping.ipynb`.
+
+## Results
+The results of the HTML scraping are stored as CSV files and can be found in the 'dataset/External Music Database' directory.
